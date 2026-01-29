@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faïçal Sawadogo - CV</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      font-size: 10pt;
+      line-height: 1.4;
+      color: #333;
+      max-width: 8.5in;
+      margin: 0 auto;
+      padding: 0.5in;
+      background: white;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .initials {
+      display: inline-block;
+      border: 2px solid #666;
+      padding: 8px 16px;
+      font-size: 18pt;
+      font-weight: bold;
+      color: #666;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: 24pt;
+      font-weight: bold;
+      letter-spacing: 2px;
+      margin-bottom: 8px;
+      color: #333;
+    }
+
+    .contact-info {
+      color: #666;
+      font-size: 10pt;
+    }
+
+    .section {
+      margin-bottom: 20px;
+    }
+
+    .section-title {
+      font-size: 11pt;
+      font-weight: 600;
+      color: #333;
+      border-bottom: 1px solid #ccc;
+      padding-bottom: 5px;
+      margin-bottom: 12px;
+    }
+
+    .summary {
+      color: #555;
+      text-align: justify;
+    }
+
+    .experience-item {
+      margin-bottom: 16px;
+      display: flex;
+      gap: 20px;
+    }
+
+    .experience-left {
+      width: 200px;
+      flex-shrink: 0;
+    }
+
+    .company {
+      font-weight: 600;
+      color: #333;
+    }
+
+    .job-title {
+      font-weight: 600;
+      color: #555;
+    }
+
+    .period {
+      color: #777;
+      font-size: 9pt;
+    }
+
+    .experience-right {
+      flex: 1;
+    }
+
+    .experience-right ul {
+      margin-left: 15px;
+    }
+
+    .experience-right li {
+      margin-bottom: 4px;
+      color: #555;
+    }
+
+    .technologies {
+      font-size: 9pt;
+      color: #666;
+      font-style: italic;
+      margin-top: 6px;
+    }
+
+    .education-item {
+      margin-bottom: 10px;
+    }
+
+    .school {
+      font-weight: 600;
+      color: #333;
+    }
+
+    .degree {
+      font-weight: 600;
+      color: #555;
+    }
+
+    .skills-grid {
+      display: flex;
+      gap: 40px;
+    }
+
+    .skills-column {
+      flex: 1;
+    }
+
+    .skill-category {
+      font-weight: 600;
+      color: #333;
+      margin-bottom: 4px;
+    }
+
+    .skill-list {
+      color: #555;
+      margin-bottom: 8px;
+    }
+
+    .links-section ul {
+      list-style: disc;
+      margin-left: 20px;
+    }
+
+    .links-section li {
+      margin-bottom: 4px;
+    }
+
+    .links-section a {
+      color: #555;
+      text-decoration: none;
+    }
+
+    .languages-grid {
+      display: flex;
+      gap: 60px;
+    }
+
+    .language-item {
+      flex: 1;
+    }
+
+    .language-name {
+      font-weight: 600;
+      color: #333;
+    }
+
+    .language-level {
+      color: #555;
+    }
+
+    .proficiency-bar {
+      height: 6px;
+      background: #ddd;
+      border-radius: 3px;
+      margin-top: 4px;
+      overflow: hidden;
+    }
+
+    .proficiency-fill {
+      height: 100%;
+      background: #666;
+      border-radius: 3px;
+    }
+
+    @media print {
+      body {
+        padding: 0;
+      }
+
+      .section {
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="initials">FS</div>
+    <h1>FAÏÇAL SAWADOGO</h1>
+    <div class="contact-info">contact@fsawadogo.me | 438-935-8129 | Lasalle, Québec H8P3M3</div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Summary</div>
+    <p class="summary">
+      Software developer with over 10 years of experience in software design, development, and maintenance.
+      Specialized in back-end architecture, CI/CD, and observability. Autonomous, rigorous, and passionate
+      about new technologies, I aim to provide innovative solutions while effectively collaborating within a team.
+    </p>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Experience</div>
+
+    <div class="experience-item">
+      <div class="experience-left">
+        <div class="company">Metro Inc (Jean Coutu) | Varennes, Quebec</div>
+        <div class="job-title">Backend Developer</div>
+        <div class="period">05/2025 - Current</div>
+      </div>
+      <div class="experience-right">
+        <ul>
+          <li>Development and optimization of complex digital solution systems.</li>
+          <li>Designed and implemented AWS Lambda functions with C#/.NET Core, reducing infrastructure costs by 40% and improving serverless scalability.</li>
+          <li>Complete development of the prescription renewal system via SMS.</li>
+          <li>Full automation of CI/CD pipelines, reducing deployment time by 60%.</li>
+        </ul>
+        <div class="technologies">Technologies: C#/.NET Core, ASP.NET Core, AWS Lambda, SQL Server, SMS Integration, Azure DevOps, CI/CD.</div>
+      </div>
+    </div>
+
+    <div class="experience-item">
+      <div class="experience-left">
+        <div class="company">Astus Inc. | Longueuil, Quebec</div>
+        <div class="job-title">Backend Developer</div>
+        <div class="period">02/2025 - Current</div>
+      </div>
+      <div class="experience-right">
+        <ul>
+          <li>Contributed to enhancing their fleet-sharing and management software, improving efficiency and scalability.</li>
+          <li>Designed and developed high-performance C# applications for distributed systems, ensuring reliability and performance.</li>
+          <li>Optimized SQL Server databases by refining queries, adding indexes, and implementing stored procedures.</li>
+          <li>Integrated observability tools with StatsD and Datadog, providing real-time monitoring and proactive issue resolution.</li>
+          <li>Migrated legacy systems to modern architectures, ensuring smooth transition and minimal downtime.</li>
+        </ul>
+        <div class="technologies">Technologies: C#/.NET Core, SQL Server, Datadog, Azure Cloud, .NET Framework, Windows Forms, RabbitMQ, Azure DevOps, CI/CD, Docker</div>
+      </div>
+    </div>
+
+    <div class="experience-item">
+      <div class="experience-left">
+        <div class="company">Beeye | Montreal, Quebec</div>
+        <div class="job-title">FullStack Developer</div>
+        <div class="period">07/2023 - 10/2023</div>
+      </div>
+      <div class="experience-right">
+        <ul>
+          <li>Led full-stack development for the Beeye SaaS platform, focusing strongly on backend optimization.</li>
+          <li>Designed and integrated Microsoft Azure Functions, enhancing platform scalability and serverless function execution.</li>
+          <li>Developed and maintained interactive Blazor pages, improving user engagement and experience.</li>
+          <li>Optimized backend performance by refining SQL Server queries, adding strategic indexes, and implementing stored procedures.</li>
+        </ul>
+        <div class="technologies">Technologies: C#/.NET Core, TDD, Blazor, Azure Functions, SQL Server, GraphQL, ASP.NET Core, Azure DevOps, CI/CD</div>
+      </div>
+    </div>
+
+    <div class="experience-item">
+      <div class="experience-left">
+        <div class="company">Ubisoft | Montreal, Quebec</div>
+        <div class="job-title">Backend Developer</div>
+        <div class="period">10/2020 - 07/2023</div>
+      </div>
+      <div class="experience-right">
+        <ul>
+          <li>Developed and optimized backend services using .NET Core (C#), enhancing scalability and performance.</li>
+          <li>Led the integration of third-party authentication services (Tencent Mobile, PlayStation, Xbox, Facebook, Google).</li>
+          <li>Implemented a monitoring system with Prometheus and Grafana, reducing critical incidents by 70%.</li>
+          <li>Contributed to the entire development lifecycle (design, development, testing, integration, support), ensuring service reliability.</li>
+          <li>Assessed and managed technical risks, optimizing decision-making and minimizing production downtime.</li>
+        </ul>
+        <div class="technologies">Technologies: C#/.NET Core, TDD, Prometheus/Grafana, OAuth/OpenID, Docker, Kubernetes, MySQL, AWS, ASP.NET Core, Kafka, Kibana</div>
+      </div>
+    </div>
+
+    <div class="experience-item">
+      <div class="experience-left">
+        <div class="company">CAE Inc. | Saint-Laurent, Quebec</div>
+        <div class="job-title">Software Developer</div>
+        <div class="period">02/2017 - 09/2020</div>
+      </div>
+      <div class="experience-right">
+        <ul>
+          <li>Developed and optimized the simulation platform and user interface (GUI), improving usability and training effectiveness for aviation professionals.</li>
+          <li>Enhanced system efficiency by refining .NET Framework and C++ implementations.</li>
+          <li>Streamlined collaboration between UI/UX designers, programmers, and cross-functional teams.</li>
+          <li>Improved documentation processes, increasing onboarding efficiency and reducing development cycle inconsistencies.</li>
+          <li>Contributed to Agile (SCRUM) workflows, leading to faster iteration cycles and improved project delivery timelines.</li>
+        </ul>
+        <div class="technologies">Technologies: .NET Framework, C++, WPF, SQL Server, C++/CLI, Jenkins, Windows Form</div>
+      </div>
+    </div>
+
+    <div class="experience-item">
+      <div class="experience-left">
+        <div class="company">Multimedia Solutions and Consulting | Montreal, Quebec</div>
+        <div class="job-title">Web Developer</div>
+        <div class="period">09/2016 - 02/2017</div>
+      </div>
+      <div class="experience-right">
+        <ul>
+          <li>Contributed to the development of new platform features, enhancing user experience and system functionality.</li>
+          <li>Developed and optimized backend services using PHP, improving performance and maintainability.</li>
+          <li>Improved technical documentation, facilitating knowledge transfer and reducing onboarding time for new developers.</li>
+          <li>Applied Object-Oriented Programming (OOP) principles to improve code structure and reusability.</li>
+          <li>Delivered clean and efficient web solutions using HTML, HTML5, and PHP, supporting business needs and client requirements.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="experience-item">
+      <div class="experience-left">
+        <div class="company">Industrielle Alliance | Montreal, Quebec</div>
+        <div class="job-title">Intern Developer</div>
+        <div class="period">05/2016 - 08/2016</div>
+      </div>
+      <div class="experience-right">
+        <ul>
+          <li>Worked in the Dental Insurance team as an intern, contributing to internal systems maintenance and development.</li>
+          <li>Updated and optimized SQL code to improve database performance and query efficiency.</li>
+          <li>Developed and maintained COBOL applications for legacy insurance systems.</li>
+          <li>Contributed to Java application development for insurance claim processing and management.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="experience-item">
+      <div class="experience-left">
+        <div class="company">Matrox | Dorval, Quebec</div>
+        <div class="job-title">Intern Developer</div>
+        <div class="period">05/2015 - 12/2015</div>
+      </div>
+      <div class="experience-right">
+        <ul>
+          <li>Served as a QA Developer focusing on testing graphic cards using Python automation scripts.</li>
+          <li>Developed and maintained automated test suites to ensure product quality and reliability.</li>
+          <li>Collaborated with hardware engineers to identify and resolve graphics processing issues.</li>
+          <li>Participated in regular team meetings and contributed to project documentation.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Education</div>
+
+    <div class="education-item">
+      <div class="school">McGill University | Montreal, QC</div>
+      <div class="degree">Professional Development Certificate in Data Science & Machine Learning</div>
+      <div class="period">Expected in 04/2026</div>
+    </div>
+
+    <div class="education-item">
+      <div class="school">École De Technologie Supérieure (ETS) | Montreal, QC</div>
+      <div class="degree">Master of Science in IT Engineering</div>
+      <div class="period">08/2022</div>
+    </div>
+
+    <div class="education-item">
+      <div class="school">Université Du Québec À Montréal (UQAM) | Montreal, QC</div>
+      <div class="degree">Bachelor of Science in Computer Science and Software Engineering</div>
+      <div class="period">12/2016</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Skills</div>
+    <div class="skills-grid">
+      <div class="skills-column">
+        <div class="skill-category">Technical Skills:</div>
+        <div class="skill-list">Programming Languages: C#, Python, C++</div>
+        <div class="skill-list">Frameworks & Libraries: ASP.NET Core, Blazor, Django, React</div>
+        <div class="skill-list">Databases: SQL Server, MySQL</div>
+        <div class="skill-list">CI/CD & DevOps: Azure DevOps, GitLab CI/CD, Docker</div>
+        <div class="skill-list">Cloud & Observability: AWS, Azure, Prometheus, Grafana</div>
+        <div class="skill-list">Others: Git, Agile (Scrum/Kanban), TDD, DDD</div>
+      </div>
+      <div class="skills-column">
+        <div class="skill-category">Interpersonal Skills:</div>
+        <div class="skill-list">Problem-solving & critical thinking: Quickly analyze and resolve complex issues.</div>
+        <div class="skill-list">Communication & collaboration: Work effectively with cross-functional teams and stakeholders.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Website, Portfolios, Profiles</div>
+    <ul class="links-section">
+      <li>Website: <a href="https://fsawadogo.me">https://fsawadogo.me</a></li>
+      <li>LinkedIn: <a href="https://www.linkedin.com/in/afsawadogo">https://www.linkedin.com/in/afsawadogo</a></li>
+      <li>Github: <a href="https://github.com/fsawadogo">https://github.com/fsawadogo</a></li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Languages</div>
+    <div class="languages-grid">
+      <div class="language-item">
+        <div class="language-name">French:</div>
+        <div class="language-level">Native/Bilingual</div>
+        <div class="proficiency-bar"><div class="proficiency-fill" style="width: 100%"></div></div>
+      </div>
+      <div class="language-item">
+        <div class="language-name">English:</div>
+        <div class="language-level">Professional</div>
+        <div class="proficiency-bar"><div class="proficiency-fill" style="width: 85%"></div></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

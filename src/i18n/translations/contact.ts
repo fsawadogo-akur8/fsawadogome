@@ -1,0 +1,57 @@
+
+export const contactTranslations = {
+  en: {
+    // Contact
+    getInTouchHeading: "Get In Touch",
+    contactInformation: "Contact Information",
+    email: "Email",
+    phone: "Phone",
+    location: "Location",
+    locationInfo: "Montreal, Qc, Canada",
+    sendMessage: "Send a Message",
+    name: "Name",
+    subject: "Subject",
+    message: "Message",
+    sending: "Sending...",
+    messageSent: "Message sent!",
+    thankYouMessage: "Thank you for reaching out. I'll get back to you as soon as possible.",
+    errorSending: "Error sending message",
+    tryAgainLater: "Please try again later",
+    availability: "I am currently seeking new opportunities in backend or fullstack development. I am particularly interested in projects involving scalable architectures, modern user interfaces, CI/CD automation, and observability. Feel free to reach out to me to discuss further!",
+    // Form validation
+    nameRequired: "Name is required",
+    emailRequired: "Email is required",
+    invalidEmail: "Please enter a valid email address",
+    subjectRequired: "Subject is required",
+    messageRequired: "Message is required",
+    messageTooShort: "Message must be at least 20 characters",
+    min20Chars: "minimum 20 characters",
+  },
+  fr: {
+    // Contact
+    getInTouchHeading: "Contactez-Moi",
+    contactInformation: "Informations de Contact",
+    email: "Courriel",
+    phone: "Téléphone",
+    location: "Emplacement",
+    locationInfo: "Montréal, Qc, Canada",
+    sendMessage: "Envoyer un Message",
+    name: "Nom",
+    subject: "Sujet",
+    message: "Message",
+    sending: "Envoi en cours...",
+    messageSent: "Message envoyé!",
+    thankYouMessage: "Merci de m'avoir contacté. Je vous répondrai dès que possible.",
+    errorSending: "Erreur d'envoi du message",
+    tryAgainLater: "Veuillez réessayer plus tard",
+    availability: "Je suis actuellement à la recherche de nouvelles opportunités en développement backend ou fullstack. Je suis particulièrement intéressé par des projets impliquant des architectures évolutives, des interfaces utilisateur modernes, l'automatisation CI/CD et l'observabilité. N'hésitez pas à me contacter pour en discuter !",
+    // Form validation
+    nameRequired: "Le nom est requis",
+    emailRequired: "L'email est requis",
+    invalidEmail: "Veuillez entrer une adresse email valide",
+    subjectRequired: "Le sujet est requis",
+    messageRequired: "Le message est requis",
+    messageTooShort: "Le message doit contenir au moins 20 caractères",
+    min20Chars: "minimum 20 caractères",
+  }
+};
